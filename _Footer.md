@@ -1,1 +1,0 @@
-https://github.com/TLNeko/https-semsetaviral.blogspot.com.wiki.git
